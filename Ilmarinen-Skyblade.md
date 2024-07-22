@@ -11,7 +11,7 @@ Where he lacks flexibility however, is in his code.  His personal ethos, which a
 
 
 ## Backstory
-
+TBD
 
 ### Pirate Code
 **Oath**:
