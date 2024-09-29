@@ -30,4 +30,4 @@ Meet their energy.  If a foe is coming at you with all they've got, it's an insu
 Give them a show, give them a story to take home. Especially if no one actually died. If they surrender, offer'm a dinner with their best bottle of wine and regale them with tales of prior adventures before sending them out home.
 
 ## Sheet
-[Sheet Download](https://www.dndbeyond.com/sheet-pdfs/nezumichris_127333059.pdf)
+[Illmarin_Skyblade Level 1.pdf](https://github.com/user-attachments/files/17177201/Illmarin_Skyblade.Level.1.pdf)
