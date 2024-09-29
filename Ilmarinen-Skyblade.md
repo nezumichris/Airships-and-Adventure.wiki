@@ -11,13 +11,13 @@ Where he lacks flexibility however, is in his code.  His personal ethos, which a
 
 
 ## Backstory
-TBD
+Ilmarinen 
 
 ### Pirate Code
 **Oath**:
 Do not rob from those in need. (no stealing food ferries for like basic stuff.  Wheat for the peasants is a no go, but a cargo full of truffle and filet mignon is fine)
 
-Leave your targets with enough supplies to make it back to safety. 
+Leave your targets with enough supplies to make it back to safety. A 
 
 Never kill a downed man. A foe deserves to be given the opportunity to try and spit in their foe's eye at least. 
 
@@ -30,4 +30,5 @@ Meet their energy.  If a foe is coming at you with all they've got, it's an insu
 Give them a show, give them a story to take home. Especially if no one actually died. If they surrender, offer'm a dinner with their best bottle of wine and regale them with tales of prior adventures before sending them out home.
 
 ## Sheet
-[Illmarin_Skyblade Level 1.pdf](https://github.com/user-attachments/files/17177201/Illmarin_Skyblade.Level.1.pdf)
+
+[Illmarin_Skyblade Level 1.pdf](https://github.com/user-attachments/files/17177441/Illmarin_Skyblade.Level.1.pdf)
