@@ -19,7 +19,7 @@ Cook - [[Monty]]
 
 Lookout - [[Alaris]]
 
-Shipwright [[Vux]]
+Shipwright [[Vuk-Yor'Mom]]
 
 # Current Mission: 
 On a route to Lux Harbor to rob from the rich and give to the poor. 
