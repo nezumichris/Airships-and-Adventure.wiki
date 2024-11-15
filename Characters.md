@@ -1,3 +1,4 @@
+# PC
 [[Alaris]]
 
 [[Ilmarinen Skyblade]]
@@ -9,3 +10,5 @@
 [[TBD - Marina]]
 
 [[TBD - River]]
+
+# NPC
