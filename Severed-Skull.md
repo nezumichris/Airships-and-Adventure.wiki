@@ -9,6 +9,18 @@ Crew are welcome to leave at any time, to be dropped off at the nearest port 50 
 
 Treasure will be split equally amongst crew. 
 
+# Current Crew
+
+Captain - [[Captain-Hadley-Daggers-Of-Death]]
+
+Pilot / Navigator - [[Illmarinen-Skyblade]]
+
+Cook - [[Monty]]
+
+Lookout - [[Alaris]]
+
+Shipwright [[Vux]]
+
 # Current Mission: 
 On a route to Lux Harbor to rob from the rich and give to the poor. 
 
