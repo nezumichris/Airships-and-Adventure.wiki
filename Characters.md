@@ -1,6 +1,6 @@
 [[Ilmarinen Skyblade]]
 
-[[TBD - Kale]]
+[[Monty]]
 
 [[TBD - Lou]]
 
