@@ -1,0 +1,2 @@
+## Sky Dice
+After getting acclimated to your role on the ship, your character will be assigned sky dice that can be applied to any roll related to your ship job, per GM designation. These dice start at a D4 and can explode, with each explosion permanently increasing the die type for that skill check when related to your ship jobs. 
