@@ -1,1 +1,1 @@
-Young lizardman who answered the call for a job as a shipwright aboard the [[Severed Skull]].  Very straightlaced, the definition of "normal".  Prone to talking at length about himself. Considered by [[Illmarinen Skyblade]] to be imminently muggable. 
+Young lizardman who answered the call for a job as a shipwright aboard the [[Severed Skull]].  Very straightlaced, the definition of "normal".  Prone to talking at length about himself. Considered by [[Ilmarinen-Skyblade]] to be imminently muggable. 
